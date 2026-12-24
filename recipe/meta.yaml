@@ -3,7 +3,7 @@
 
 package:
   name: r-clustvarsel
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c7cd2811eed9980bb5bdbb35fa82da6e7816145e6e2865ed64ff76dbdbed07d7
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
